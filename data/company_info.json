@@ -1,0 +1,32 @@
+{
+  "company_name": "Multi-Agent Customer",
+  "product_catalog": [
+    {
+      "id": "prod-001",
+      "name": "CustomerOps Pro",
+      "price": 299,
+      "currency": "USD",
+      "description": "AI-driven customer operations platform with sales and support orchestration."
+    },
+    {
+      "id": "prod-002",
+      "name": "SupportFlow Suite",
+      "price": 199,
+      "currency": "USD",
+      "description": "Automated support ticket routing, knowledge-base lookup, and issue resolution workflows."
+    },
+    {
+      "id": "prod-003",
+      "name": "SalesPredictor",
+      "price": 149,
+      "currency": "USD",
+      "description": "Intent-based sales recommendation engine for high-conversion customer outreach."
+    }
+  ],
+  "refund_policy": "Customers may request a refund within 30 days of purchase. Refunds are issued after review and may take 5-7 business days.",
+  "contact_details": {
+    "email": "support@multiagentcustomer.com",
+    "phone": "+1-800-555-0199",
+    "address": "123 Automation Way, Suite 100, Tech City, CA"
+  }
+}

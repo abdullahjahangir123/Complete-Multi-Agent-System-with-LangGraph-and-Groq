@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langgraph
+groq
+pydantic
+python-dotenv
+pytest
+redis
+sqlalchemy
